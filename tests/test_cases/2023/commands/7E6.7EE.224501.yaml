@@ -1,6 +1,9 @@
 command_id: 7E6.7EE.224501
 test_cases:
 - expected_values:
+    BOLT_BRAKE_PEDAL_POS_1: 0
+  response: 7EE056245010000
+- expected_values:
     BOLT_BRAKE_PEDAL_POS_1: -0.14
   response: 7EE05624501FFF2
 - expected_values:
