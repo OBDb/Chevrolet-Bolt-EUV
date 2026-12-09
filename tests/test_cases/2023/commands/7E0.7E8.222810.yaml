@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222810
+test_cases:
+- expected_values:
+    BOLT_THROTTLE_POS_CALC_V2: 0
+  response: '7E80462281000'
+- expected_values:
+    BOLT_THROTTLE_POS_CALC_V2: 16.47059
+  response: 7E8046228102A
+- expected_values:
+    BOLT_THROTTLE_POS_CALC_V2: 17.2549
+  response: 7E8046228102C
+- expected_values:
+    BOLT_THROTTLE_POS_CALC_V2: 66.27451
+  response: 7E804622810A9
