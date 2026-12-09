@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     BOLT_TP_FL_241: 231
   response: '641056250050E70'
+- expected_values:
+    BOLT_TP_FL_241: 242
+  response: 641056250050F20
