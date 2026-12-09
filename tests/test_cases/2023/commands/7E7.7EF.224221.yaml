@@ -1,8 +1,8 @@
 command_id: 7E7.7EF.224221
 test_cases:
 - expected_values:
-    BOLT_HVBAT_CMU65_VOLT: 3.41375
-  response: 7EF05624221AEC8
+    BOLT_HVBAT_CMU65_VOLT: 3.36431
+  response: 7EF05624221AC40
 - expected_values:
     BOLT_HVBAT_CMU65_VOLT: 3.49622
   response: 7EF05624221B301
