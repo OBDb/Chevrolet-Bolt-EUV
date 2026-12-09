@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     BOLT_TP_RL: 228.25
   response: '641056250080E44'
+- expected_values:
+    BOLT_TP_RL: 244.75
+  response: 641056250080F4C
