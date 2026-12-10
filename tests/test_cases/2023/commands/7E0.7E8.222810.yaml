@@ -4,11 +4,20 @@ test_cases:
     BOLT_THROTTLE_POS_CALC_V2: 0
   response: '7E80462281000'
 - expected_values:
+    BOLT_THROTTLE_POS_CALC_V2: 0.39216
+  response: '7E80462281001'
+- expected_values:
     BOLT_THROTTLE_POS_CALC_V2: 16.47059
   response: 7E8046228102A
 - expected_values:
     BOLT_THROTTLE_POS_CALC_V2: 17.2549
   response: 7E8046228102C
+- expected_values:
+    BOLT_THROTTLE_POS_CALC_V2: 21.96078
+  response: '7E80462281038'
+- expected_values:
+    BOLT_THROTTLE_POS_CALC_V2: 48.62745
+  response: 7E8046228107C
 - expected_values:
     BOLT_THROTTLE_POS_CALC_V2: 66.27451
   response: 7E804622810A9
