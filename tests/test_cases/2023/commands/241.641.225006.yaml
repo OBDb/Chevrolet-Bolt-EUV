@@ -19,5 +19,8 @@ test_cases:
     BOLT_TP_FR_241: 231
   response: '641056250060E70'
 - expected_values:
+    BOLT_TP_FR_241: 233.75
+  response: 641056250060E9C
+- expected_values:
     BOLT_TP_FR_241: 244.75
   response: 641056250060F4C

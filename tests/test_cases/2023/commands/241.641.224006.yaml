@@ -1,6 +1,9 @@
 command_id: 241.641.224006
 test_cases:
 - expected_values:
+    BOLT_TID_FR: 2168805435
+  response: 641076240068145583B
+- expected_values:
     BOLT_TID_FR: 2169624620
   response: 641076240068151D82C
 - expected_values:
