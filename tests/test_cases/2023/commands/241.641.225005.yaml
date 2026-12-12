@@ -4,6 +4,9 @@ test_cases:
     BOLT_TP_FL_241: 220
   response: 641056250050DC0
 - expected_values:
+    BOLT_TP_FL_241: 222.75
+  response: 641056250050DEC
+- expected_values:
     BOLT_TP_FL_241: 225.5
   response: '641056250050E18'
 - expected_values:

@@ -4,6 +4,9 @@ test_cases:
     BOLT_BRAKE_PEDAL_POS_1: 0
   response: 7EE056245010000
 - expected_values:
+    BOLT_BRAKE_PEDAL_POS_1: 15.63
+  response: 7EE05624501061B
+- expected_values:
     BOLT_BRAKE_PEDAL_POS_1: -0.14
   response: 7EE05624501FFF2
 - expected_values:
@@ -15,3 +18,6 @@ test_cases:
 - expected_values:
     BOLT_BRAKE_PEDAL_POS_1: -0.11
   response: 7EE05624501FFF5
+- expected_values:
+    BOLT_BRAKE_PEDAL_POS_1: -0.06
+  response: 7EE05624501FFFA
