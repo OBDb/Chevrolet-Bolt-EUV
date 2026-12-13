@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222434
+test_cases:
+- expected_values:
+    BOLT_ECM_AXLE_TQ_DRIVER_REQ: -909
+  response: '7E8056224345479'
+- expected_values:
+    BOLT_ECM_AXLE_TQ_DRIVER_REQ: 0
+  response: '7E8056224345806'
+- expected_values:
+    BOLT_ECM_AXLE_TQ_DRIVER_REQ: 243
+  response: 7E80562243458F9
+- expected_values:
+    BOLT_ECM_AXLE_TQ_DRIVER_REQ: 2564
+  response: 7E805622434620A
