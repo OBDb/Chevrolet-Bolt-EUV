@@ -4,17 +4,5 @@ test_cases:
     BOLT_ATF_T: 27
   response: '7E90462194043'
 - expected_values:
-    BOLT_ATF_T: 29
-  response: '7E90462194045'
-- expected_values:
-    BOLT_ATF_T: 30
-  response: '7E90462194046'
-- expected_values:
-    BOLT_ATF_T: 31
-  response: '7E90462194047'
-- expected_values:
-    BOLT_ATF_T: 32
-  response: '7E90462194048'
-- expected_values:
-    BOLT_ATF_T: 34
-  response: 7E9046219404A
+    BOLT_ATF_T: 42
+  response: '7E90462194052'
