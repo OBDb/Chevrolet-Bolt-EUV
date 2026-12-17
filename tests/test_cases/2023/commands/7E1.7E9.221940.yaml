@@ -6,8 +6,8 @@ test_cases:
     221940
     7E90462194038
 - expected_values:
-    BOLT_ATF_T: 2
-  response: 7E9046219402A
+    BOLT_ATF_T: -2
+  response: '7E90462194026'
 - expected_values:
     BOLT_ATF_T: 59
   response: '7E90462194063'
