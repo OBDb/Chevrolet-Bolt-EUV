@@ -1,8 +1,8 @@
 command_id: 7E1.7E9.221940
 test_cases:
 - expected_values:
-    BOLT_ATF_T: 27
-  response: '7E90462194043'
+    BOLT_ATF_T: 18
+  response: 7E9046219403A
 - expected_values:
-    BOLT_ATF_T: 42
-  response: '7E90462194052'
+    BOLT_ATF_T: 49
+  response: '7E90462194059'
